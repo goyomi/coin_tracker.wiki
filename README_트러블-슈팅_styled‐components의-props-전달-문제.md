@@ -1,12 +1,12 @@
 # styled-components의 props 전달 문제
 ## Trouble 🫧 
-* 문제 상황: styled-components를 사용할 때 컴포넌트로 부터 props를 받아오면 props가 DOM요소에 전달되는 에러가 발생한다. 
+* 문제 상황: `styled-components`를 사용할 때 컴포넌트로 부터 props를 받아오면 props가 DOM요소에 전달되는 에러가 발생한다. 
 * 의도한 기능: props의 상태를 이용해서 style을 변경하고 싶었다.
 <br/>
 
 ## 문제 분석 및 연구 🔬
 ### Styled-Components란?
-Styled-Components는 JavaScript 코드 내에서 CSS를 선언하는 방식으로, 컴포넌트 기반의 스타일링을 가능하게 하는 CSS-in-JS 라이브러리이다. 이 도구는 스타일을 컴포넌트 수준에서 캡슐화하여 스타일 충돌을 방지하고, React 컴포넌트의 props를 기반으로 동적 스타일링을 쉽게 구현할 수 있게 해준다.
+`styled-Components`는 JavaScript 코드 내에서 CSS를 선언하는 방식으로, 컴포넌트 기반의 스타일링을 가능하게 하는 CSS-in-JS 라이브러리이다. 이 도구는 스타일을 컴포넌트 수준에서 캡슐화하여 스타일 충돌을 방지하고, React 컴포넌트의 props를 기반으로 동적 스타일링을 쉽게 구현할 수 있게 해준다.
 
 ### unknown prop is being sent through to the DOM
 ![스타일 컴포넌트에서 props가 DOM에 전달되는 에러](https://github.com/goyomi/coin_tracker/assets/122963246/0de2bc2e-53ef-4b67-90f2-c1d067ee5c54)
