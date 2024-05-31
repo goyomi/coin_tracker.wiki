@@ -1,6 +1,6 @@
 # styled-components의 props 전달 문제
 ## Trouble 🫧 
-* 문제 상황: styled-components를 사용할 때 컴포넌트로 부터 props를 받아오면 props가 DOM요소에 전달된다는 콘솔에러가 발생하였다. 
+* 문제 상황: styled-components를 사용할 때 컴포넌트로 부터 props를 받아오면 props가 DOM요소에 전달되는 에러가 발생한다. 
 * 의도한 기능: props의 상태를 이용해서 style을 변경하고 싶었다.
 <br/>
 
